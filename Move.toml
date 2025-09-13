@@ -1,0 +1,15 @@
+[package]
+name = "BasictokenswapDapp"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0xa711f0998851d8169eeaef662b58f8f490846375e695a4c167816a2822adc0fc"      
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
